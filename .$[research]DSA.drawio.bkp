@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Page-1" id="lTk_YM_8AerEHsBu_3yp">
-    <mxGraphModel dx="3499" dy="1709" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2678" dy="1273" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2099,98 +2099,121 @@
             <mxPoint x="4330" y="4790" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP một chiều" vertex="1">
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;1D DP&lt;/div&gt;" vertex="1">
           <mxGeometry height="20" width="50" x="4340" y="4620" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP trên lưới và hai chiều" vertex="1">
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Grid and 2D DP&lt;/div&gt;" vertex="1">
           <mxGeometry height="20" width="90" x="4340" y="4653" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Họ knapsack" vertex="1">
-          <mxGeometry height="20" width="50" x="4340" y="4686" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Knapsack Family&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="60" x="4340" y="4686" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP trên xâu" vertex="1">
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;DP on Strings&lt;/div&gt;" vertex="1">
           <mxGeometry height="20" width="50" x="4340" y="4719" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Dãy con tăng dài nhất (LIS)" vertex="1">
-          <mxGeometry height="20" width="100" x="4340" y="4752" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Longest Increasing Subsequence (LIS)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="130" x="4340" y="4752" as="geometry" />
         </mxCell>
         <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=#001DBC;strokeWidth=0.65;curved=0;fillColor=#0050ef;align=left;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.1538" as="geometry">
             <Array as="points">
-              <mxPoint x="4320" y="4290" />
-              <mxPoint x="4320" y="4530" />
+              <mxPoint x="4360" y="4000" />
+              <mxPoint x="4360" y="4240" />
             </Array>
-            <mxPoint x="4330" y="4290" as="sourcePoint" />
-            <mxPoint x="4330" y="4530" as="targetPoint" />
+            <mxPoint x="4370" y="4000" as="sourcePoint" />
+            <mxPoint x="4370" y="4240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP khoảng (interval DP)" vertex="1">
-          <mxGeometry height="20" width="90" x="4340" y="4300" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Interval DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="55" x="4380" y="4010" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP bitmask" vertex="1">
-          <mxGeometry height="20" width="40" x="4340" y="4333" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Bitmask DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="55" x="4380" y="4043" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP trên cây" vertex="1">
-          <mxGeometry height="20" width="40" x="4340" y="4366" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;DP on Trees&lt;/div&gt;" vertex="1">
+          <mxGeometry height="18" width="55" x="4380" y="4076" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP chữ số (digit DP)" vertex="1">
-          <mxGeometry height="20" width="80" x="4340" y="4399" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Digit DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="80" x="4380" y="4109" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP xác suất và kỳ vọng" vertex="1">
-          <mxGeometry height="20" width="80" x="4340" y="4432" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Probability and Expected Value DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="120" x="4380" y="4142" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP trên DAG, đồ thị và trò chơi" vertex="1">
-          <mxGeometry height="20" width="110" x="4340" y="4465" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;DP on DAGs, Graphs, and Games&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="120" x="4380" y="4175" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP đếm và tổ hợp" vertex="1">
-          <mxGeometry height="20" width="80" x="4340" y="4500" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Counting and Combinatorics DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="110" x="4380" y="4210" as="geometry" />
         </mxCell>
         <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-21" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=#001DBC;strokeWidth=0.65;curved=0;fillColor=#0050ef;align=left;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.3333" as="geometry">
             <Array as="points">
-              <mxPoint x="4320" y="4880" />
-              <mxPoint x="4320" y="5190" />
+              <mxPoint x="4400" y="5360" />
+              <mxPoint x="4400" y="5670" />
             </Array>
-            <mxPoint x="4330" y="4880" as="sourcePoint" />
-            <mxPoint x="4330" y="5190" as="targetPoint" />
+            <mxPoint x="4410" y="5360" as="sourcePoint" />
+            <mxPoint x="4410" y="5670" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Tăng tốc chuyển trạng thái bằng cấu trúc dữ liệu" vertex="1">
-          <mxGeometry height="20" width="160" x="4340" y="4890" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Speeding Up Transitions with Data Structures" vertex="1">
+          <mxGeometry height="20" width="160" x="4420" y="5370" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Nhân ma trận" vertex="1">
-          <mxGeometry height="20" width="50" x="4340" y="4923" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Matrix Multiplication" vertex="1">
+          <mxGeometry height="20" width="80" x="4420" y="5403" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Convex Hull Trick và Li Chao tree" vertex="1">
-          <mxGeometry height="20" width="120" x="4340" y="4956" as="geometry" />
-        </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Tối ưu chia để trị (D&amp;amp;C DP)" vertex="1">
-          <mxGeometry height="20" width="100" x="4340" y="4989" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Divide and Conquer Optimization" vertex="1">
+          <mxGeometry height="20" width="120" x="4420" y="5469" as="geometry" />
         </mxCell>
         <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Aliens trick (WQS, nới lỏng Lagrange)" vertex="1">
-          <mxGeometry height="20" width="130" x="4340" y="5022" as="geometry" />
+          <mxGeometry height="20" width="130" x="4420" y="5502" as="geometry" />
         </mxCell>
         <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Slope trick" vertex="1">
-          <mxGeometry height="20" width="110" x="4340" y="5055" as="geometry" />
+          <mxGeometry height="20" width="110" x="4420" y="5535" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP hồ sơ (broken profile)" vertex="1">
-          <mxGeometry height="20" width="90" x="4340" y="5090" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Broken Profile DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="90" x="4420" y="5570" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="SOS DP và tích chập tập con" vertex="1">
-          <mxGeometry height="20" width="110" x="4340" y="5125" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;SOS DP and Subset Convolution&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="110" x="4420" y="5605" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="DP thành phần liên thông" vertex="1">
-          <mxGeometry height="20" width="90" x="4340" y="5160" as="geometry" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="&lt;div&gt;Connected Components DP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="100" x="4420" y="5640" as="geometry" />
         </mxCell>
-        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-32" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=light-dark(#929090, #ededed);strokeWidth=0.65;curved=0;" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.5" as="geometry">
-            <Array as="points">
-              <mxPoint x="4300" y="4400" />
-              <mxPoint x="4300" y="5080" />
-            </Array>
-            <mxPoint x="4320" y="4400" as="sourcePoint" />
-            <mxPoint x="4320" y="5080" as="targetPoint" />
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-32" edge="1" parent="1" source="WRRAQ9s5JbLDS6tsyA5Q-24" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=#001DBC;strokeWidth=0.65;curved=0;fillColor=#0050ef;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3421" as="geometry">
+            <Array as="points" />
+            <mxPoint x="4360" y="4120" as="sourcePoint" />
+            <mxPoint x="4440" y="5440" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-33" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=light-dark(#929090, #ededed);strokeWidth=0.65;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="WRRAQ9s5JbLDS6tsyA5Q-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="4260" y="4920" />
+              <mxPoint x="4260" y="4673" />
+            </Array>
+            <mxPoint x="4300" y="4920" as="sourcePoint" />
+            <mxPoint x="4230" y="4740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyxnd9t5K-T9a6p_PcRH-1" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;strokeWidth=0.75;endFill=0;strokeColor=#001DBC;fontFamily=Comic Sans MS;fillColor=#0050ef;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="4300" y="4720" as="sourcePoint" />
+            <mxPoint x="4320" y="4720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dyxnd9t5K-T9a6p_PcRH-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=#001DBC;strokeWidth=0.65;curved=0;fillColor=#0050ef;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.3311" as="geometry">
+            <Array as="points">
+              <mxPoint x="4300" y="4120" />
+              <mxPoint x="4300" y="5440" />
+            </Array>
+            <mxPoint x="4360" y="4120" as="sourcePoint" />
+            <mxPoint x="4400" y="5440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Convex Hull Trick and Li Chao Tree" vertex="1">
+          <mxGeometry height="20" width="120" x="4425" y="5436" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
