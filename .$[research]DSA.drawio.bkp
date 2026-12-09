@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Page-1" id="lTk_YM_8AerEHsBu_3yp">
-    <mxGraphModel dx="2678" dy="1273" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2888" dy="1385" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2214,6 +2214,105 @@
         </mxCell>
         <mxCell id="WRRAQ9s5JbLDS6tsyA5Q-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;align=left;" value="Convex Hull Trick and Li Chao Tree" vertex="1">
           <mxGeometry height="20" width="120" x="4425" y="5436" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(204, 255, 204);&quot;&gt;DP&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="4045" y="4620" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(255, 204, 204);&quot;&gt;Array&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="3070" y="4570" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Prefix Sum" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4590" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Difference Array" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4613" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Two Pointers" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4637" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Sliding Window" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4660" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(204, 255, 204);&quot;&gt;Greedy&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="3210" y="4570" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Greedy" vertex="1">
+          <mxGeometry height="20" width="80" x="3205" y="4590" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Prove the correctness" vertex="1">
+          <mxGeometry height="20" width="80" x="3205" y="4613" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(229, 204, 255);&quot;&gt;Range Query&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="3330" y="4570" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Fenwick Tree" vertex="1">
+          <mxGeometry height="20" width="80" x="3325" y="4590" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Segment Tree" vertex="1">
+          <mxGeometry height="20" width="80" x="3325" y="4613" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Sparse Table" vertex="1">
+          <mxGeometry height="20" width="80" x="3325" y="4636" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(255, 255, 204);&quot;&gt;Combinatorics&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="3210" y="4750" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Hoán vị" vertex="1">
+          <mxGeometry height="20" width="80" x="3205" y="4770" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="tổ hợp" vertex="1">
+          <mxGeometry height="20" width="80" x="3205" y="4793" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Inclusion–Exclusion" vertex="1">
+          <mxGeometry height="20" width="80" x="3205" y="4816" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(204, 229, 255);&quot;&gt;Bit Manipulation&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="80" x="3340" y="4750" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="XOR" vertex="1">
+          <mxGeometry height="20" width="80" x="3340" y="4770" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Bitmask" vertex="1">
+          <mxGeometry height="20" width="80" x="3340" y="4792" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="bit operation" vertex="1">
+          <mxGeometry height="20" width="80" x="3340" y="4815" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(255, 230, 204);&quot;&gt;Game Theory&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="3070" y="4750" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Nim" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4771" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-26" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Sprague–Grundy" vertex="1">
+          <mxGeometry height="20" width="80" x="3065" y="4794" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(204, 255, 255);&quot;&gt;Sorting &amp;amp; Searching&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="90" x="2880" y="4720" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="sort" vertex="1">
+          <mxGeometry height="20" width="80" x="2885" y="4739.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-29" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Binary Search" vertex="1">
+          <mxGeometry height="20" width="80" x="2885" y="4762.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Binary Search on Answer" vertex="1">
+          <mxGeometry height="20" width="90" x="2880" y="4785.5" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Times New Roman;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(255, 255, 204);&quot;&gt;Number Theory&lt;/span&gt;" vertex="1">
+          <mxGeometry height="20" width="70" x="2920" y="4560" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="GCD" vertex="1">
+          <mxGeometry height="20" width="80" x="2915" y="4580" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="LCM" vertex="1">
+          <mxGeometry height="20" width="80" x="2915" y="4603" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Sieve" vertex="1">
+          <mxGeometry height="20" width="80" x="2915" y="4626" as="geometry" />
+        </mxCell>
+        <mxCell id="UE9jHRfubEKIpWDrMSft-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="modulo" vertex="1">
+          <mxGeometry height="20" width="80" x="2915" y="4649" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
