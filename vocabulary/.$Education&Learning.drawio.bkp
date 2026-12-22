@@ -1,0 +1,77 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="XnFDb6B5xZV86PMHWbVL">
+    <mxGraphModel dx="670" dy="332" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="early childhood education&lt;div&gt;/&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;/ˌɜːli ˌtʃaɪldhʊd ˌedʒuˈkeɪʃn/&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;/&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="104" x="310" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="424" y="483" />
+              <mxPoint x="424" y="393" />
+            </Array>
+            <mxPoint x="434" y="483" as="sourcePoint" />
+            <mxPoint x="434" y="393" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-3" edge="1" parent="1" source="1WXs_09OkcxwmhgdjXzw-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="362" y="443" />
+            </Array>
+            <mxPoint x="504" y="403" as="sourcePoint" />
+            <mxPoint x="424" y="443" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Early childhood education narrows the gap before school even starts.&lt;br&gt;The city has doubled its spending on early childhood education." vertex="1">
+          <mxGeometry height="30" width="266" x="434" y="443" as="geometry" />
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="invest in/expand + early childhood education" vertex="1">
+          <mxGeometry height="15" width="187" x="433" y="423" as="geometry" />
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;dashed=1;" value="&lt;div&gt;giáo dục mầm non&lt;/div&gt;" vertex="1">
+          <mxGeometry height="15" width="150" x="434" y="398" as="geometry" />
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="417" y="390" />
+            </Array>
+            <mxPoint x="407" y="390" as="sourcePoint" />
+            <mxPoint x="417" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="417" y="426" />
+            </Array>
+            <mxPoint x="417" y="416" as="sourcePoint" />
+            <mxPoint x="407" y="426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="390" />
+            </Array>
+            <mxPoint x="307" y="400" as="sourcePoint" />
+            <mxPoint x="317" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="1WXs_09OkcxwmhgdjXzw-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="426" />
+            </Array>
+            <mxPoint x="317" y="426" as="sourcePoint" />
+            <mxPoint x="307" y="416" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
