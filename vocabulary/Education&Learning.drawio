@@ -1,75 +1,702 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="XnFDb6B5xZV86PMHWbVL">
-    <mxGraphModel dx="760" dy="377" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="856" dy="424" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="1WXs_09OkcxwmhgdjXzw-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="early childhood education&lt;div&gt;/&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;/ˌɜːli ˌtʃaɪldhʊd ˌedʒuˈkeɪʃn/&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;/&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="104" x="310" y="393" as="geometry" />
+          <mxGeometry height="30" width="104" x="313" y="393" as="geometry" />
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
             <Array as="points">
-              <mxPoint x="424" y="483" />
-              <mxPoint x="424" y="393" />
+              <mxPoint x="427" y="483" />
+              <mxPoint x="427" y="393" />
             </Array>
-            <mxPoint x="434" y="483" as="sourcePoint" />
-            <mxPoint x="434" y="393" as="targetPoint" />
+            <mxPoint x="437" y="483" as="sourcePoint" />
+            <mxPoint x="437" y="393" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-3" edge="1" parent="1" source="1WXs_09OkcxwmhgdjXzw-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
             <Array as="points">
-              <mxPoint x="362" y="443" />
+              <mxPoint x="365" y="443" />
             </Array>
-            <mxPoint x="504" y="403" as="sourcePoint" />
-            <mxPoint x="424" y="443" as="targetPoint" />
+            <mxPoint x="507" y="403" as="sourcePoint" />
+            <mxPoint x="427" y="443" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Early childhood education narrows the gap before school even starts.&lt;br&gt;The city has doubled its spending on early childhood education." vertex="1">
-          <mxGeometry height="30" width="266" x="434" y="443" as="geometry" />
+          <mxGeometry height="30" width="266" x="437" y="443" as="geometry" />
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="invest in/expand + early childhood education" vertex="1">
-          <mxGeometry height="15" width="187" x="433" y="423" as="geometry" />
+          <mxGeometry height="15" width="187" x="436" y="423" as="geometry" />
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;dashed=1;" value="&lt;div&gt;giáo dục mầm non&lt;/div&gt;" vertex="1">
-          <mxGeometry height="15" width="150" x="434" y="398" as="geometry" />
+          <mxGeometry height="15" width="150" x="437" y="398" as="geometry" />
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="417" y="390" />
+              <mxPoint x="420" y="390" />
             </Array>
-            <mxPoint x="407" y="390" as="sourcePoint" />
-            <mxPoint x="417" y="400" as="targetPoint" />
+            <mxPoint x="410" y="390" as="sourcePoint" />
+            <mxPoint x="420" y="400" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="417" y="426" />
+              <mxPoint x="420" y="426" />
             </Array>
-            <mxPoint x="417" y="416" as="sourcePoint" />
-            <mxPoint x="407" y="426" as="targetPoint" />
+            <mxPoint x="420" y="416" as="sourcePoint" />
+            <mxPoint x="410" y="426" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="307" y="390" />
+              <mxPoint x="310" y="390" />
             </Array>
-            <mxPoint x="307" y="400" as="sourcePoint" />
-            <mxPoint x="317" y="390" as="targetPoint" />
+            <mxPoint x="310" y="400" as="sourcePoint" />
+            <mxPoint x="320" y="390" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="1WXs_09OkcxwmhgdjXzw-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
-              <mxPoint x="307" y="426" />
+              <mxPoint x="310" y="426" />
             </Array>
-            <mxPoint x="317" y="426" as="sourcePoint" />
-            <mxPoint x="307" y="416" as="targetPoint" />
+            <mxPoint x="320" y="426" as="sourcePoint" />
+            <mxPoint x="310" y="416" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="compulsory education&lt;div&gt;/kəmˌpʌlsəri ˌedʒuˈkeɪʃn/&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="104" x="313" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="427" y="613" />
+              <mxPoint x="427" y="523" />
+            </Array>
+            <mxPoint x="437" y="613" as="sourcePoint" />
+            <mxPoint x="437" y="523" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-3" edge="1" parent="1" source="s9scHigu7nkGuALHWe_w-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="573" />
+            </Array>
+            <mxPoint x="507" y="533" as="sourcePoint" />
+            <mxPoint x="427" y="573" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Compulsory education now ends at the age of sixteen.&lt;div&gt;Vietnam extended compulsory education to nine years.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="233" x="437" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="extend/complete + compulsory education" vertex="1">
+          <mxGeometry height="15" width="164" x="436" y="553" as="geometry" />
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="giáo dục bắt buộc" vertex="1">
+          <mxGeometry height="15" width="150" x="437" y="528" as="geometry" />
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="520" />
+            </Array>
+            <mxPoint x="410" y="520" as="sourcePoint" />
+            <mxPoint x="420" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="556" />
+            </Array>
+            <mxPoint x="420" y="546" as="sourcePoint" />
+            <mxPoint x="410" y="556" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="520" />
+            </Array>
+            <mxPoint x="310" y="530" as="sourcePoint" />
+            <mxPoint x="320" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9scHigu7nkGuALHWe_w-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="556" />
+            </Array>
+            <mxPoint x="320" y="556" as="sourcePoint" />
+            <mxPoint x="310" y="546" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="higher education&lt;br&gt;/ˌhaɪə ˌedʒuˈkeɪʃn/" vertex="1">
+          <mxGeometry height="30" width="104" x="313" y="653" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="427" y="743" />
+              <mxPoint x="427" y="653" />
+            </Array>
+            <mxPoint x="437" y="743" as="sourcePoint" />
+            <mxPoint x="437" y="653" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-3" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="365" y="703" />
+            </Array>
+            <mxPoint x="507" y="663" as="sourcePoint" />
+            <mxPoint x="427" y="703" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Higher education remains out of reach for many rural families.&lt;br&gt;She was the first in her family to enter higher education." vertex="1">
+          <mxGeometry height="30" width="243" x="437" y="703" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="enter/widen access to + higher education" vertex="1">
+          <mxGeometry height="15" width="164" x="436" y="683" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="giáo dục đại học" vertex="1">
+          <mxGeometry height="15" width="150" x="437" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="650" />
+            </Array>
+            <mxPoint x="410" y="650" as="sourcePoint" />
+            <mxPoint x="420" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="420" y="686" />
+            </Array>
+            <mxPoint x="420" y="676" as="sourcePoint" />
+            <mxPoint x="410" y="686" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="650" />
+            </Array>
+            <mxPoint x="310" y="660" as="sourcePoint" />
+            <mxPoint x="320" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="686" />
+            </Array>
+            <mxPoint x="320" y="686" as="sourcePoint" />
+            <mxPoint x="310" y="676" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="90" x="590" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="vocational training&lt;br&gt;/vəʊˌkeɪʃənl ˈtreɪnɪŋ/" vertex="1">
+          <mxGeometry height="30" width="104" x="315.9999999999999" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-35" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="429.9999999999999" y="853" />
+              <mxPoint x="429.9999999999999" y="763" />
+            </Array>
+            <mxPoint x="439.9999999999999" y="853" as="sourcePoint" />
+            <mxPoint x="439.9999999999999" y="763" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-36" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-34" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="367.9999999999999" y="813" />
+            </Array>
+            <mxPoint x="509.9999999999999" y="773" as="sourcePoint" />
+            <mxPoint x="429.9999999999999" y="813" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Vocational training prepares school leavers for skilled trades.&lt;div&gt;The factory provides vocational training for new recruits.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="243" x="440" y="813" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="provide/undergo + vocational training" vertex="1">
+          <mxGeometry height="15" width="141" x="439" y="793" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="đào tạo nghề" vertex="1">
+          <mxGeometry height="15" width="150" x="439.9999999999999" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="422.9999999999999" y="760" />
+            </Array>
+            <mxPoint x="412.9999999999999" y="760" as="sourcePoint" />
+            <mxPoint x="422.9999999999999" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-41" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="422.9999999999999" y="796" />
+            </Array>
+            <mxPoint x="422.9999999999999" y="786" as="sourcePoint" />
+            <mxPoint x="412.9999999999999" y="796" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-42" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="312.9999999999999" y="760" />
+            </Array>
+            <mxPoint x="312.9999999999999" y="770" as="sourcePoint" />
+            <mxPoint x="322.9999999999999" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-43" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="312.9999999999999" y="796" />
+            </Array>
+            <mxPoint x="322.9999999999999" y="796" as="sourcePoint" />
+            <mxPoint x="312.9999999999999" y="786" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="592.9999999999999" y="768" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="state school&lt;br&gt;/ˈsteɪt skuːl/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="903" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="993" />
+              <mxPoint x="426.9999999999999" y="903" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="993" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="903" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-47" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-45" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="953" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="913" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="953" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Most children in the district attend a state school.&lt;br&gt;State schools receive their funding from local taxes." vertex="1">
+          <mxGeometry height="30" width="213" x="437" y="953" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="attend/go to + a state school" vertex="1">
+          <mxGeometry height="15" width="117.5" x="436" y="933" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="trường công lập" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="908" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-51" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="900" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="900" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="910" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="936" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="926" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="936" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-53" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="900" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="910" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-54" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="936" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="936" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="926" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ đếm được;" vertex="1">
+          <mxGeometry height="15" width="83" x="589.9999999999999" y="908" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-56" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="private tuition&lt;br&gt;/ˌpraɪvət tjuˈɪʃn/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="1023" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-57" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="1113" />
+              <mxPoint x="426.9999999999999" y="1023" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="1113" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="1023" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-58" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-56" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="1073" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="1033" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="1073" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Wealthier parents pay for private tuition before the entrance exam.&lt;br&gt;Private tuition gives some candidates an unfair advantage." vertex="1">
+          <mxGeometry height="30" width="263" x="437" y="1073" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="pay for/rely on + private tuition" vertex="1">
+          <mxGeometry height="15" width="125.5" x="436" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-61" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="việc học thêm, dạy kèm" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-62" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1020" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="1020" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-63" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1056" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="1046" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="1056" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-64" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1020" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="1030" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="1020" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-65" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1056" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="1056" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="1046" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="589.9999999999999" y="1028" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-67" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="boarding school&lt;br&gt;/ˈbɔːdɪŋ skuːl/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="1143" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-68" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="1233" />
+              <mxPoint x="426.9999999999999" y="1143" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="1233" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="1143" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-69" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-67" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="1193" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="1153" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="1193" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="His parents sent him to a boarding school at the age of eleven.&lt;br&gt;Boarding schools charge far more than day schools." vertex="1">
+          <mxGeometry height="30" width="243" x="437" y="1193" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="send sb to/be at + a boarding school" vertex="1">
+          <mxGeometry height="15" width="141" x="436" y="1173" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="trường nội trú" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="1148" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-73" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1140" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="1140" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="1150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-74" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1176" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="1166" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="1176" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-75" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1140" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="1150" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="1140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-76" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1176" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="1176" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="1166" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-77" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="589.9999999999999" y="1148" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-78" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="distance learning&lt;br&gt;/ˈdɪstəns ˌlɜːnɪŋ/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="1243" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-79" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="1333" />
+              <mxPoint x="426.9999999999999" y="1243" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="1333" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="1243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-80" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-78" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="1293" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="1253" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="1293" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-81" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Distance learning allows nurses to study while they work.&lt;br&gt;She completed her degree through distance learning." vertex="1">
+          <mxGeometry height="30" width="223" x="437" y="1293" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-82" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="through/by + distance learning" vertex="1">
+          <mxGeometry height="15" width="117.5" x="436" y="1273" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-83" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="học từ xa" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="1248" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-84" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1240" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="1240" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="1250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-85" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1276" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="1266" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="1276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-86" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1240" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="1250" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="1240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-87" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1276" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="1276" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="1266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-88" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="589.9999999999999" y="1248" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="lifelong learning&lt;br&gt;/ˌlaɪflɒŋ ˈlɜːnɪŋ/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="1363" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-90" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="1453" />
+              <mxPoint x="426.9999999999999" y="1363" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="1453" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="1363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-91" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-89" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="1413" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="1373" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="1413" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-92" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Lifelong learning helps older workers stay employable.&lt;br&gt;The library promotes lifelong learning through free courses." vertex="1">
+          <mxGeometry height="30" width="236" x="437" y="1413" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-93" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="promote/be committed to + lifelong learning" vertex="1">
+          <mxGeometry height="15" width="174" x="436" y="1393" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-94" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="học tập suốt đời" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="1368" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-95" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1360" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="1360" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="1370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-96" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1396" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="1386" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="1396" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-97" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1360" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="1370" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="1360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-98" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1396" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="1396" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="1386" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-99" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="589.9999999999999" y="1368" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="adult literacy&lt;br&gt;/ˌædʌlt ˈlɪtərəsi/" vertex="1">
+          <mxGeometry height="30" width="104" x="312.9999999999999" y="1483" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-101" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="426.9999999999999" y="1573" />
+              <mxPoint x="426.9999999999999" y="1483" />
+            </Array>
+            <mxPoint x="436.9999999999999" y="1573" as="sourcePoint" />
+            <mxPoint x="436.9999999999999" y="1483" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-102" edge="1" parent="1" source="tyWLHKkf-lPvmc1ewFxh-100" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="364.9999999999999" y="1533" />
+            </Array>
+            <mxPoint x="506.9999999999999" y="1493" as="sourcePoint" />
+            <mxPoint x="426.9999999999999" y="1533" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-103" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Adult literacy has improved sharply over two decades.&lt;br&gt;The programme raised adult literacy in three provinces." vertex="1">
+          <mxGeometry height="30" width="213" x="437" y="1533" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="improve/raise + adult literacy" vertex="1">
+          <mxGeometry height="15" width="117.5" x="436" y="1513" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-105" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="tỉ lệ biết chữ ở người lớn" vertex="1">
+          <mxGeometry height="15" width="150" x="436.9999999999999" y="1488" as="geometry" />
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-106" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1480" />
+            </Array>
+            <mxPoint x="409.9999999999999" y="1480" as="sourcePoint" />
+            <mxPoint x="419.9999999999999" y="1490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-107" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="419.9999999999999" y="1516" />
+            </Array>
+            <mxPoint x="419.9999999999999" y="1506" as="sourcePoint" />
+            <mxPoint x="409.9999999999999" y="1516" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-108" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1480" />
+            </Array>
+            <mxPoint x="309.9999999999999" y="1490" as="sourcePoint" />
+            <mxPoint x="319.9999999999999" y="1480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-109" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="309.9999999999999" y="1516" />
+            </Array>
+            <mxPoint x="319.9999999999999" y="1516" as="sourcePoint" />
+            <mxPoint x="309.9999999999999" y="1506" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tyWLHKkf-lPvmc1ewFxh-110" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="104" x="590" y="1488" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
