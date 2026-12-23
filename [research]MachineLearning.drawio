@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Trang-1" id="bUrqccBIE45um2CTs345">
-    <mxGraphModel dx="4132" dy="3915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
+    <mxGraphModel dx="3894" dy="3797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6446,7 +6446,7 @@
         <mxCell id="UXuDXrvGMm2qimw9P3Q--2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#d6b656;fontFamily=Times New Roman;fontSize=8;fillColor=#fff2cc;" value="How fast is the quantity changing?" vertex="1">
           <mxGeometry height="20" width="120" x="2340" y="-350" as="geometry" />
         </mxCell>
-        <mxCell id="UXuDXrvGMm2qimw9P3Q--3" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-3" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UXuDXrvGMm2qimw9P3Q--2" value="">
+        <mxCell id="UXuDXrvGMm2qimw9P3Q--3" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-3" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="UXuDXrvGMm2qimw9P3Q--2" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
               <mxPoint x="2320" y="-340" />
@@ -6458,7 +6458,7 @@
         <mxCell id="UXuDXrvGMm2qimw9P3Q--4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#d6b656;fontFamily=Times New Roman;fontSize=8;fillColor=#fff2cc;" value="What is the total change in the quantity over a given period of time?" vertex="1">
           <mxGeometry height="20" width="230" x="2340" y="-70" as="geometry" />
         </mxCell>
-        <mxCell id="UXuDXrvGMm2qimw9P3Q--5" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-4" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="UXuDXrvGMm2qimw9P3Q--4" value="">
+        <mxCell id="UXuDXrvGMm2qimw9P3Q--5" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-4" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;curved=0;" target="UXuDXrvGMm2qimw9P3Q--4" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
             <Array as="points">
               <mxPoint x="2320" y="-60" />
@@ -6623,8 +6623,14 @@
         <mxCell id="UXuDXrvGMm2qimw9P3Q--72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#6c8ebf;fontFamily=Times New Roman;fontSize=8;fillColor=#dae8fc;dashed=1;" value="" vertex="1">
           <mxGeometry height="80" width="10" x="2460" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3Ax_LeclVcz16UdKj76r-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="$$\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i)\,\Delta x, \qquad \Delta x = \frac{b-a}{n}$$" vertex="1">
-          <mxGeometry height="30" width="190" x="2600" y="-40" as="geometry" />
+        <mxCell id="3Ax_LeclVcz16UdKj76r-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i)\,\Delta x, \qquad \Delta x = \frac{b-a}{n}$$" vertex="1">
+          <mxGeometry height="30" width="180" x="2600" y="-40" as="geometry" />
+        </mxCell>
+        <mxCell id="3Ax_LeclVcz16UdKj76r-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="$$\text{Conversely:} \quad \frac{d}{dx} \int_a^x f(t)\,dt = f(x)$$" vertex="1">
+          <mxGeometry height="30" width="180" x="2600" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="3Ax_LeclVcz16UdKj76r-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\begin{gathered} \textbf{Fundamental Theorem of Calculus (Part 2)} \\[8pt] \text{If } f \text{ is continuous on } [a,b] \text{ and } F&#39; = f \text{ on } (a,b) \\ \text{(with } F \text{ continuous on } [a,b]\text{), then:} \\[8pt] \int_a^b f(x)\,dx = F(b) - F(a)&amp;nbsp; \end{gathered}$$" vertex="1">
+          <mxGeometry height="80" width="200" x="2600" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
