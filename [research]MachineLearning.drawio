@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Trang-1" id="bUrqccBIE45um2CTs345">
-    <mxGraphModel dx="3894" dy="3797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
+    <mxGraphModel dx="3894" dy="3818" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6246,9 +6246,6 @@
         <mxCell id="3u9HstEM15Zb3FDI_ZZb-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Fundamental Theorem of Calculus" vertex="1">
           <mxGeometry height="20" width="120" x="2120" y="-380" as="geometry" />
         </mxCell>
-        <mxCell id="3u9HstEM15Zb3FDI_ZZb-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Times New Roman;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Advanced Topics" vertex="1">
-          <mxGeometry height="20" width="60" x="2068" y="30" as="geometry" />
-        </mxCell>
         <mxCell id="3u9HstEM15Zb3FDI_ZZb-11" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=light-dark(#929090, #ededed);strokeWidth=0.65;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;fontFamily=Times New Roman;" target="3u9HstEM15Zb3FDI_ZZb-6" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0047" as="geometry">
             <Array as="points">
@@ -6256,15 +6253,6 @@
             </Array>
             <mxPoint x="2030" y="-410" as="sourcePoint" />
             <mxPoint x="2000" y="-380" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="3u9HstEM15Zb3FDI_ZZb-12" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-1" style="endArrow=none;html=1;rounded=1;endFill=0;strokeColor=light-dark(#929090, #ededed);strokeWidth=0.65;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;fontFamily=Times New Roman;" target="3u9HstEM15Zb3FDI_ZZb-10" value="">
-          <mxGeometry height="50" relative="1" width="50" x="-0.0525" as="geometry">
-            <Array as="points">
-              <mxPoint x="2025" y="40" />
-            </Array>
-            <mxPoint x="2020" y="-590" as="sourcePoint" />
-            <mxPoint x="1990" y="-560" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="3u9HstEM15Zb3FDI_ZZb-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;endFill=0;strokeColor=light-dark(#929090, #ededed);strokeWidth=0.65;fontFamily=Times New Roman;" value="">
@@ -6623,14 +6611,154 @@
         <mxCell id="UXuDXrvGMm2qimw9P3Q--72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#6c8ebf;fontFamily=Times New Roman;fontSize=8;fillColor=#dae8fc;dashed=1;" value="" vertex="1">
           <mxGeometry height="80" width="10" x="2460" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="3Ax_LeclVcz16UdKj76r-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(x_i)\,\Delta x, \qquad \Delta x = \frac{b-a}{n}$$" vertex="1">
-          <mxGeometry height="30" width="180" x="2600" y="-40" as="geometry" />
+        <mxCell id="3Ax_LeclVcz16UdKj76r-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\int_a^b f(x)\,dx =&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;\lim_{n \to \infty} \sum_{i=1}^{n} f(x_i)\,\Delta x, \qquad \Delta x = \frac{b-a}{n}$$" vertex="1">
+          <mxGeometry height="30" width="190" x="2600" y="-40" as="geometry" />
         </mxCell>
         <mxCell id="3Ax_LeclVcz16UdKj76r-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="$$\text{Conversely:} \quad \frac{d}{dx} \int_a^x f(t)\,dt = f(x)$$" vertex="1">
-          <mxGeometry height="30" width="180" x="2600" y="90" as="geometry" />
+          <mxGeometry height="30" width="180" x="2600" y="200" as="geometry" />
         </mxCell>
-        <mxCell id="3Ax_LeclVcz16UdKj76r-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\begin{gathered} \textbf{Fundamental Theorem of Calculus (Part 2)} \\[8pt] \text{If } f \text{ is continuous on } [a,b] \text{ and } F&#39; = f \text{ on } (a,b) \\ \text{(with } F \text{ continuous on } [a,b]\text{), then:} \\[8pt] \int_a^b f(x)\,dx = F(b) - F(a)&amp;nbsp; \end{gathered}$$" vertex="1">
-          <mxGeometry height="80" width="200" x="2600" as="geometry" />
+        <mxCell id="3Ax_LeclVcz16UdKj76r-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="$$\begin{gathered} \textbf{Fundamental Theorem of Calculus (Part 2)} \\[8pt] \text{If } f \text{ is continuous on } [a,b] \text{ and } F&#39; = f \text{ on } (a,b) (Antiderivative) \\ \text{(with } F \text{ continuous on } [a,b]\text{), then:} \\[8pt] \int_a^b f(x)\,dx = F(b) - F(a)&amp;nbsp; \end{gathered}$$" vertex="1">
+          <mxGeometry height="80" width="230" x="2600" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-1" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="5bf7HAqS3PcpjU7ds1Bo-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2025" y="-570" />
+            </Array>
+            <mxPoint x="2340" y="-600" as="sourcePoint" />
+            <mxPoint x="2390" y="-650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Gradient, Jacobian, and Hessian" vertex="1">
+          <mxGeometry height="20" width="120" x="2200" y="-580" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Chain Rule of Derivation" vertex="1">
+          <mxGeometry height="20" width="90" x="2160" y="-760" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-5" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="5bf7HAqS3PcpjU7ds1Bo-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2040" y="-750" />
+            </Array>
+            <mxPoint x="2340" y="-600" as="sourcePoint" />
+            <mxPoint x="2390" y="-650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Derivatives and Partial Derivatives" vertex="1">
+          <mxGeometry height="20" width="120" x="2120" y="-960" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-8" edge="1" parent="1" source="3u9HstEM15Zb3FDI_ZZb-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=0;" target="5bf7HAqS3PcpjU7ds1Bo-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2040" y="-950" />
+            </Array>
+            <mxPoint x="2170" y="-810" as="sourcePoint" />
+            <mxPoint x="2220" y="-860" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2110" y="-350" />
+              <mxPoint x="2110" y="-470" />
+            </Array>
+            <mxPoint x="2120" y="-350" as="sourcePoint" />
+            <mxPoint x="2120" y="-470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0033" as="geometry">
+            <Array as="points">
+              <mxPoint x="2090" y="-400" />
+            </Array>
+            <mxPoint x="2110" y="-400" as="sourcePoint" />
+            <mxPoint x="2090" y="-478.32" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0167" as="geometry">
+            <Array as="points">
+              <mxPoint x="2480" y="-500" />
+              <mxPoint x="2480" y="-550" />
+              <mxPoint x="2480" y="-600" />
+            </Array>
+            <mxPoint x="2490" y="-500" as="sourcePoint" />
+            <mxPoint x="2490" y="-600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Gradient" vertex="1">
+          <mxGeometry height="20" width="39" x="2491" y="-590" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Jacobian" vertex="1">
+          <mxGeometry height="20" width="39" x="2491" y="-560" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="Hessian" vertex="1">
+          <mxGeometry height="20" width="39" x="2491" y="-530" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-17" edge="1" parent="1" source="5bf7HAqS3PcpjU7ds1Bo-2" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.75;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2290" y="-520" />
+            </Array>
+            <mxPoint x="2340" y="-610" as="sourcePoint" />
+            <mxPoint x="2480" y="-520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.2246" as="geometry">
+            <Array as="points">
+              <mxPoint x="2590" y="-160" />
+              <mxPoint x="2590" y="-370" />
+            </Array>
+            <mxPoint x="2600" y="-160" as="sourcePoint" />
+            <mxPoint x="2600" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="2790" y="-100" />
+              <mxPoint x="2790" y="-370" />
+            </Array>
+            <mxPoint x="2800" y="-100" as="sourcePoint" />
+            <mxPoint x="2800" y="-370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-23" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#001DBC;fillColor=#0050ef;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2650" y="-30" as="sourcePoint" />
+            <mxPoint x="2670" y="-30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#001DBC;fillColor=#0050ef;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.8" as="geometry">
+            <Array as="points">
+              <mxPoint x="2660" y="-70" />
+            </Array>
+            <mxPoint x="2660" y="-30" as="sourcePoint" />
+            <mxPoint x="2670" y="-70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;verticalAlign=middle;" value="When we divide the area into a finite number of rectangles, we usually obtain only an approximation. To get the exact result, we need to take the limit as \(n\) approaches infinity." vertex="1">
+          <mxGeometry height="30" width="200" x="2670" y="-80" as="geometry" />
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-26" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#001DBC;fillColor=#0050ef;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2660" y="76" as="sourcePoint" />
+            <mxPoint x="2770" y="76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-27" edge="1" parent="1" source="5bf7HAqS3PcpjU7ds1Bo-28" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#001DBC;exitX=0;exitY=0.5;exitDx=0;exitDy=0;fillColor=#0050ef;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.6914" as="geometry">
+            <Array as="points">
+              <mxPoint x="2720" y="132" />
+            </Array>
+            <mxPoint x="2760" y="96" as="sourcePoint" />
+            <mxPoint x="2720" y="76" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="5bf7HAqS3PcpjU7ds1Bo-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;" value="&lt;div&gt;Suppose that:&lt;/div&gt;&lt;div&gt;- \(F(t)\) represents the position of a car at time \(t\).&lt;/div&gt;&lt;div&gt;- \(f(t)\) represents the velocity of the car at time \(t\).&lt;/div&gt;&lt;div&gt;Since velocity is the derivative of position with respect to time,&lt;/div&gt;&lt;div&gt;\(F&#39;(t)=f(t)\)&lt;/div&gt;&lt;div&gt;Assume that \(F(1)=10\) km and \(F(5)=50\) km.&lt;/div&gt;&lt;div&gt;By the Fundamental Theorem of Calculus, the displacement of the car from \(t=1\) to \(t=5\) is:&lt;/div&gt;&lt;div&gt;\(\int_1^5 f(t)\,dt=F(5)-F(1)=50-10=40\text{ km}\)&lt;/div&gt;&lt;div&gt;The integral of velocity over a time interval gives the total displacement.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="310" x="2760" y="84" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
