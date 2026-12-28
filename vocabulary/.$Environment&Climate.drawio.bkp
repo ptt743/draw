@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="GRPZzcft3gOVapPaDy67">
-    <mxGraphModel dx="822" dy="456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="792" dy="420" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -306,8 +306,8 @@
             <mxPoint x="396.9999999999999" y="763" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="G9jQ0PpfnXSepziNRjcF-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Text" vertex="1">
-          <mxGeometry height="30" width="180" x="406.9999999999999" y="763" as="geometry" />
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Extreme weather now hits the region twice a year.&lt;br&gt;Insurers have raised premiums because of extreme weather." vertex="1">
+          <mxGeometry height="30" width="203" x="407" y="763" as="geometry" />
         </mxCell>
         <mxCell id="G9jQ0PpfnXSepziNRjcF-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="extreme weather + events" vertex="1">
           <mxGeometry height="15" width="104" x="406" y="743" as="geometry" />
@@ -351,8 +351,410 @@
             <mxPoint x="279.9999999999999" y="736" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="G9jQ0PpfnXSepziNRjcF-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Text" vertex="1">
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
           <mxGeometry height="15" width="83" x="559.9999999999999" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="heatwave&lt;br&gt;/ˈhiːtweɪv/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="829.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="919.9999999999998" />
+              <mxPoint x="384" y="829.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="919.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="829.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-3" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="879.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="839.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="879.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="A heatwave closed schools across the north.&lt;br&gt;The city recorded its longest heatwave on record." vertex="1">
+          <mxGeometry height="30" width="180" x="394" y="879.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="a heatwave + hits/breaks" vertex="1">
+          <mxGeometry height="15" width="91" x="393" y="859.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="đợt nắng nóng kéo dài" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="834.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="826.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="826.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="836.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="862.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="852.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="862.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="826.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="836.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="826.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="862.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="862.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="852.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="drought&lt;br&gt;/draʊt/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="952.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-12" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="1042.9999999999998" />
+              <mxPoint x="384" y="952.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="1042.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="952.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-13" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-11" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="1002.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="962.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="1002.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Three years of drought emptied the reservoirs&lt;br&gt;Farmers in the highlands were hit hardest by the drought." vertex="1">
+          <mxGeometry height="30" width="196" x="394" y="1003" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="suffer/be hit by + drought" vertex="1">
+          <mxGeometry height="15" width="91" x="393" y="982.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="hạn hán" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="957.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-17" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="949.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="949.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="959.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="985.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="975.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="985.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="949.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="959.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="949.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-20" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="985.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="985.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="975.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="flash flooding&lt;br&gt;/flæʃ ˈflʌdɪŋ/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="1072.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-22" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="1162.9999999999998" />
+              <mxPoint x="384" y="1072.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="1162.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="1072.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-23" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-21" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="1122.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="1082.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="1122.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Concrete surfaces make flash flooding worse.&lt;br&gt;The valley is prone to flash flooding in September." vertex="1">
+          <mxGeometry height="30" width="180" x="394" y="1122.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="cause/be prone to + flash flooding" vertex="1">
+          <mxGeometry height="15" width="117" x="393" y="1103" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="lũ quét" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="1077.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-27" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1069.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="1069.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="1079.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-28" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1105.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="1095.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="1105.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-29" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1069.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="1079.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="1069.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-30" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1105.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="1105.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="1095.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="rising sea levels&lt;br&gt;/ˌraɪzɪŋ siː ˈlevlz/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="1192.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-32" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="1282.9999999999998" />
+              <mxPoint x="384" y="1192.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="1282.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="1192.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-33" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-31" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="1242.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="1202.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="1242.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Rising sea levels threaten the entire delta.&lt;br&gt;&lt;div style=&quot;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Whole villages have moved inland because of rising sea levels.&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="394" y="1242.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="&amp;nbsp;threaten/be displaced by + rising sea levels" vertex="1">
+          <mxGeometry height="15" width="157" x="393" y="1223" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="&lt;div&gt;mực nước biển dâng&lt;/div&gt;" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="1197.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-37" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1189.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="1189.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="1199.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-38" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1225.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="1215.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="1225.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-39" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1189.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="1199.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="1189.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1225.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="1225.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="1215.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-41" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="ocean acidification&lt;br&gt;/ˌəʊʃn əˌsɪdɪfɪˈkeɪʃn/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="1302.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-42" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="1392.9999999999998" />
+              <mxPoint x="384" y="1302.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="1392.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="1302.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-43" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-41" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="1352.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="1312.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="1352.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Ocean acidification dissolves the shells of young oysters.&lt;br&gt;Extra carbon dioxide accelerates ocean acidification." vertex="1">
+          <mxGeometry height="30" width="186" x="394" y="1353" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="cause/accelerate + ocean acidification" vertex="1">
+          <mxGeometry height="15" width="150" x="393" y="1333" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="hiện tượng axit hoá đại dương" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="1307.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-47" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1299.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="1299.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="1309.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-48" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1335.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="1325.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="1335.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-49" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1299.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="1309.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="1299.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-50" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1335.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="1335.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="1325.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-51" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="desertification&lt;br&gt;/dɪˌzɜːtɪfɪˈkeɪʃn/" vertex="1">
+          <mxGeometry height="30" width="91" x="283" y="1432.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="384" y="1522.9999999999998" />
+              <mxPoint x="384" y="1432.9999999999998" />
+            </Array>
+            <mxPoint x="394" y="1522.9999999999998" as="sourcePoint" />
+            <mxPoint x="394" y="1432.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-53" edge="1" parent="1" source="KRUKaysl943lYTVSgI4x-51" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="328.5" y="1482.9999999999998" />
+            </Array>
+            <mxPoint x="464" y="1442.9999999999998" as="sourcePoint" />
+            <mxPoint x="384" y="1482.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Overgrazing leads to desertification within a decade.&lt;br&gt;Tree belts have halted desertification along the border." vertex="1">
+          <mxGeometry height="30" width="180" x="394" y="1482.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="halt/lead to + desertification" vertex="1">
+          <mxGeometry height="15" width="107" x="393" y="1463" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="hiện tượng hoang mạc hoá" vertex="1">
+          <mxGeometry height="15" width="150" x="394" y="1437.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-57" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1429.9999999999998" />
+            </Array>
+            <mxPoint x="367" y="1429.9999999999998" as="sourcePoint" />
+            <mxPoint x="377" y="1439.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-58" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="377" y="1465.9999999999998" />
+            </Array>
+            <mxPoint x="377" y="1455.9999999999998" as="sourcePoint" />
+            <mxPoint x="367" y="1465.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-59" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1429.9999999999998" />
+            </Array>
+            <mxPoint x="280" y="1439.9999999999998" as="sourcePoint" />
+            <mxPoint x="290" y="1429.9999999999998" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KRUKaysl943lYTVSgI4x-60" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1465.9999999999998" />
+            </Array>
+            <mxPoint x="290" y="1465.9999999999998" as="sourcePoint" />
+            <mxPoint x="280" y="1455.9999999999998" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
