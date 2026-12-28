@@ -1,0 +1,360 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="GRPZzcft3gOVapPaDy67">
+    <mxGraphModel dx="822" dy="456" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="climate change&lt;br&gt;/ˈklaɪmət tʃeɪndʒ/" vertex="1">
+          <mxGeometry height="30" width="104" x="282.9999999999999" y="243" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="396.9999999999999" y="333" />
+              <mxPoint x="396.9999999999999" y="243" />
+            </Array>
+            <mxPoint x="406.9999999999999" y="333" as="sourcePoint" />
+            <mxPoint x="406.9999999999999" y="243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-3" edge="1" parent="1" source="G9jQ0PpfnXSepziNRjcF-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="334.9999999999999" y="293" />
+            </Array>
+            <mxPoint x="476.9999999999999" y="253" as="sourcePoint" />
+            <mxPoint x="396.9999999999999" y="293" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Climate change is already reshaping the rice calendar.&lt;br&gt;No single country can tackle climate change alone." vertex="1">
+          <mxGeometry height="30" width="213" x="407" y="293" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="tackle/adapt to/accelerate + climate change" vertex="1">
+          <mxGeometry height="15" width="174" x="406" y="273" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="biến đổi khí hậu" vertex="1">
+          <mxGeometry height="15" width="150" x="406.9999999999999" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="240" />
+            </Array>
+            <mxPoint x="379.9999999999999" y="240" as="sourcePoint" />
+            <mxPoint x="389.9999999999999" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="276" />
+            </Array>
+            <mxPoint x="389.9999999999999" y="266" as="sourcePoint" />
+            <mxPoint x="379.9999999999999" y="276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="240" />
+            </Array>
+            <mxPoint x="279.9999999999999" y="250" as="sourcePoint" />
+            <mxPoint x="289.9999999999999" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="276" />
+            </Array>
+            <mxPoint x="289.9999999999999" y="276" as="sourcePoint" />
+            <mxPoint x="279.9999999999999" y="266" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="559.9999999999999" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="global warming&lt;br&gt;/ˌɡləʊbl ˈwɔːmɪŋ/" vertex="1">
+          <mxGeometry height="30" width="104" x="282.9999999999999" y="363" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-13" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="396.9999999999999" y="453" />
+              <mxPoint x="396.9999999999999" y="363" />
+            </Array>
+            <mxPoint x="406.9999999999999" y="453" as="sourcePoint" />
+            <mxPoint x="406.9999999999999" y="363" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-14" edge="1" parent="1" source="G9jQ0PpfnXSepziNRjcF-12" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="334.9999999999999" y="413" />
+            </Array>
+            <mxPoint x="476.9999999999999" y="373" as="sourcePoint" />
+            <mxPoint x="396.9999999999999" y="413" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Global warming has pushed average temperatures up by one degree.&lt;br&gt;Burning coal contributes directly to global warming." vertex="1">
+          <mxGeometry height="30" width="263" x="407" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="slow/contribute to + global warming" vertex="1">
+          <mxGeometry height="15" width="144" x="406" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="sự nóng lên toàn cầu" vertex="1">
+          <mxGeometry height="15" width="150" x="406.9999999999999" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-18" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="360" />
+            </Array>
+            <mxPoint x="379.9999999999999" y="360" as="sourcePoint" />
+            <mxPoint x="389.9999999999999" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="396" />
+            </Array>
+            <mxPoint x="389.9999999999999" y="386" as="sourcePoint" />
+            <mxPoint x="379.9999999999999" y="396" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-20" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="360" />
+            </Array>
+            <mxPoint x="279.9999999999999" y="370" as="sourcePoint" />
+            <mxPoint x="289.9999999999999" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-21" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="396" />
+            </Array>
+            <mxPoint x="289.9999999999999" y="396" as="sourcePoint" />
+            <mxPoint x="279.9999999999999" y="386" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="559.9999999999999" y="368" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="carbon emissions&lt;br&gt;/ˌkɑːbən ɪˈmɪʃnz/" vertex="1">
+          <mxGeometry height="30" width="104" x="282.9999999999999" y="483" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-24" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="396.9999999999999" y="573" />
+              <mxPoint x="396.9999999999999" y="483" />
+            </Array>
+            <mxPoint x="406.9999999999999" y="573" as="sourcePoint" />
+            <mxPoint x="406.9999999999999" y="483" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-25" edge="1" parent="1" source="G9jQ0PpfnXSepziNRjcF-23" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="334.9999999999999" y="533" />
+            </Array>
+            <mxPoint x="476.9999999999999" y="493" as="sourcePoint" />
+            <mxPoint x="396.9999999999999" y="533" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Carbon emissions fell during the lockdown.&lt;br&gt;The airline offsets its carbon emissions by planting trees." vertex="1">
+          <mxGeometry height="30" width="223" x="407" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="reduce/offset + carbon emissions" vertex="1">
+          <mxGeometry height="15" width="132.5" x="406" y="513" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="lượng phát thải carbon" vertex="1">
+          <mxGeometry height="15" width="150" x="406.9999999999999" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-29" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="480" />
+            </Array>
+            <mxPoint x="379.9999999999999" y="480" as="sourcePoint" />
+            <mxPoint x="389.9999999999999" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-30" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="516" />
+            </Array>
+            <mxPoint x="389.9999999999999" y="506" as="sourcePoint" />
+            <mxPoint x="379.9999999999999" y="516" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-31" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="480" />
+            </Array>
+            <mxPoint x="279.9999999999999" y="490" as="sourcePoint" />
+            <mxPoint x="289.9999999999999" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-32" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="516" />
+            </Array>
+            <mxPoint x="289.9999999999999" y="516" as="sourcePoint" />
+            <mxPoint x="279.9999999999999" y="506" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ số nhiều" vertex="1">
+          <mxGeometry height="15" width="83" x="559.9999999999999" y="488" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="carbon footprint&lt;br&gt;/ˌkɑːbən ˈfʊtprɪnt/" vertex="1">
+          <mxGeometry height="30" width="104" x="282.9999999999999" y="603" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-35" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="396.9999999999999" y="693" />
+              <mxPoint x="396.9999999999999" y="603" />
+            </Array>
+            <mxPoint x="406.9999999999999" y="693" as="sourcePoint" />
+            <mxPoint x="406.9999999999999" y="603" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-36" edge="1" parent="1" source="G9jQ0PpfnXSepziNRjcF-34" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="334.9999999999999" y="653" />
+            </Array>
+            <mxPoint x="476.9999999999999" y="613" as="sourcePoint" />
+            <mxPoint x="396.9999999999999" y="653" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Air freight has an enormous carbon footprint.&lt;br&gt;Eating less meat shrinks a household&#39;s carbon footprint." vertex="1">
+          <mxGeometry height="30" width="213" x="407" y="653" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="have/shrink + a carbon footprint" vertex="1">
+          <mxGeometry height="15" width="132.5" x="406" y="633" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="dấu chân carbon" vertex="1">
+          <mxGeometry height="15" width="150" x="406.9999999999999" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-40" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="600" />
+            </Array>
+            <mxPoint x="379.9999999999999" y="600" as="sourcePoint" />
+            <mxPoint x="389.9999999999999" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-41" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="636" />
+            </Array>
+            <mxPoint x="389.9999999999999" y="626" as="sourcePoint" />
+            <mxPoint x="379.9999999999999" y="636" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-42" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="600" />
+            </Array>
+            <mxPoint x="279.9999999999999" y="610" as="sourcePoint" />
+            <mxPoint x="289.9999999999999" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-43" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="636" />
+            </Array>
+            <mxPoint x="289.9999999999999" y="636" as="sourcePoint" />
+            <mxPoint x="279.9999999999999" y="626" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ đếm được" vertex="1">
+          <mxGeometry height="15" width="83" x="559.9999999999999" y="608" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="extreme weather&lt;br&gt;/ɪkˌstriːm ˈweðə/" vertex="1">
+          <mxGeometry height="30" width="104" x="282.9999999999999" y="713" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-46" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="396.9999999999999" y="803" />
+              <mxPoint x="396.9999999999999" y="713" />
+            </Array>
+            <mxPoint x="406.9999999999999" y="803" as="sourcePoint" />
+            <mxPoint x="406.9999999999999" y="713" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-47" edge="1" parent="1" source="G9jQ0PpfnXSepziNRjcF-45" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="334.9999999999999" y="763" />
+            </Array>
+            <mxPoint x="476.9999999999999" y="723" as="sourcePoint" />
+            <mxPoint x="396.9999999999999" y="763" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Text" vertex="1">
+          <mxGeometry height="30" width="180" x="406.9999999999999" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="extreme weather + events" vertex="1">
+          <mxGeometry height="15" width="104" x="406" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="thời tiết cực đoan" vertex="1">
+          <mxGeometry height="15" width="150" x="406.9999999999999" y="718" as="geometry" />
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-51" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="710" />
+            </Array>
+            <mxPoint x="379.9999999999999" y="710" as="sourcePoint" />
+            <mxPoint x="389.9999999999999" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-52" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="389.9999999999999" y="746" />
+            </Array>
+            <mxPoint x="389.9999999999999" y="736" as="sourcePoint" />
+            <mxPoint x="379.9999999999999" y="746" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-53" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="710" />
+            </Array>
+            <mxPoint x="279.9999999999999" y="720" as="sourcePoint" />
+            <mxPoint x="289.9999999999999" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-54" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="279.9999999999999" y="746" />
+            </Array>
+            <mxPoint x="289.9999999999999" y="746" as="sourcePoint" />
+            <mxPoint x="279.9999999999999" y="736" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="G9jQ0PpfnXSepziNRjcF-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Text" vertex="1">
+          <mxGeometry height="15" width="83" x="559.9999999999999" y="718" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

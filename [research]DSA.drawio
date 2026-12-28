@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Page-1" id="lTk_YM_8AerEHsBu_3yp">
-    <mxGraphModel dx="3491" dy="1670" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2974" dy="1442" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -2267,16 +2267,16 @@
           <mxGeometry height="20" width="80" x="3205" y="4816" as="geometry" />
         </mxCell>
         <mxCell id="UE9jHRfubEKIpWDrMSft-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(204, 229, 255);&quot;&gt;Bit Manipulation&lt;/span&gt;" vertex="1">
-          <mxGeometry height="20" width="80" x="3340" y="4750" as="geometry" />
+          <mxGeometry height="20" width="80" x="3320" y="5440" as="geometry" />
         </mxCell>
         <mxCell id="UE9jHRfubEKIpWDrMSft-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="XOR" vertex="1">
-          <mxGeometry height="20" width="80" x="3340" y="4770" as="geometry" />
+          <mxGeometry height="20" width="80" x="3320" y="5460" as="geometry" />
         </mxCell>
         <mxCell id="UE9jHRfubEKIpWDrMSft-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="Bitmask" vertex="1">
-          <mxGeometry height="20" width="80" x="3340" y="4792" as="geometry" />
+          <mxGeometry height="20" width="80" x="3320" y="5482" as="geometry" />
         </mxCell>
         <mxCell id="UE9jHRfubEKIpWDrMSft-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;strokeColor=#808080;strokeWidth=0.5;fontSize=8;" value="bit operation" vertex="1">
-          <mxGeometry height="20" width="80" x="3340" y="4815" as="geometry" />
+          <mxGeometry height="20" width="80" x="3320" y="5505" as="geometry" />
         </mxCell>
         <mxCell id="UE9jHRfubEKIpWDrMSft-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontFamily=Comic Sans MS;fontSize=10;" value="&lt;span style=&quot;background-color: rgb(255, 230, 204);&quot;&gt;Game Theory&lt;/span&gt;" vertex="1">
           <mxGeometry height="20" width="70" x="3070" y="4750" as="geometry" />
