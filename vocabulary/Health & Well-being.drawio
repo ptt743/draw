@@ -1,0 +1,80 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="S9k5p-UX0PpMvkJUk3pP">
+    <mxGraphModel dx="705" dy="374" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="public health&lt;br&gt;/ˌpʌblɪk ˈhelθ/" vertex="1">
+          <mxGeometry height="30" width="104" x="163" y="123" as="geometry" />
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-2" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0909" as="geometry">
+            <Array as="points">
+              <mxPoint x="277" y="213" />
+              <mxPoint x="277" y="123" />
+            </Array>
+            <mxPoint x="287" y="213" as="sourcePoint" />
+            <mxPoint x="287" y="123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-3" edge="1" parent="1" source="Ams-hUihFxFK6HFrumvJ-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0.5;exitY=1;exitDx=0;exitDy=0;curved=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0532" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="173" />
+            </Array>
+            <mxPoint x="357" y="133" as="sourcePoint" />
+            <mxPoint x="277" y="173" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=top;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="Public health improved faster than medicine in the last century.&lt;br&gt;Clean water is the oldest public health measure." vertex="1">
+          <mxGeometry height="30" width="223" x="287.0000000000001" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Comic Sans MS;" value="&amp;nbsp;a public health + campaign/crisis" vertex="1">
+          <mxGeometry height="15" width="134" x="286.0000000000001" y="153" as="geometry" />
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="y tế công cộng" vertex="1">
+          <mxGeometry height="15" width="150" x="287" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="120" />
+            </Array>
+            <mxPoint x="260" y="120" as="sourcePoint" />
+            <mxPoint x="270" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-8" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="156" />
+            </Array>
+            <mxPoint x="270" y="146" as="sourcePoint" />
+            <mxPoint x="260" y="156" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-9" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="120" />
+            </Array>
+            <mxPoint x="160" y="130" as="sourcePoint" />
+            <mxPoint x="170" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-10" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#CC0000;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="156" />
+            </Array>
+            <mxPoint x="170" y="156" as="sourcePoint" />
+            <mxPoint x="160" y="146" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ams-hUihFxFK6HFrumvJ-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="danh từ không đếm được;" vertex="1">
+          <mxGeometry height="15" width="104" x="440" y="128" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
