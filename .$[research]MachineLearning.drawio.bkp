@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36">
   <diagram name="Trang-1" id="bUrqccBIE45um2CTs345">
-    <mxGraphModel dx="4326" dy="4047" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
+    <mxGraphModel dx="5433" dy="4633" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -6885,22 +6885,22 @@
           <mxGeometry height="15" width="82" x="2880" y="-1015" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#e1d5e7;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Vector-valued Functions" vertex="1">
-          <mxGeometry height="15" width="82" x="2920" y="-981.5" as="geometry" />
+          <mxGeometry height="15" width="82" x="2930" y="-987.5" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Partial Derivatives" vertex="1">
-          <mxGeometry height="15" width="69" x="2920" y="-859" as="geometry" />
+          <mxGeometry height="15" width="69" x="2930" y="-886.5" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-34" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Directional Derivatives" vertex="1">
-          <mxGeometry height="15" width="82" x="2920" y="-831" as="geometry" />
+          <mxGeometry height="15" width="82" x="2930" y="-838.5" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#e1d5e7;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Gradient" vertex="1">
-          <mxGeometry height="15" width="39" x="2920" y="-803" as="geometry" />
+          <mxGeometry height="15" width="39" x="2930" y="-760" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#fff2cc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Total Derivative" vertex="1">
-          <mxGeometry height="15" width="60" x="2920" y="-775.5" as="geometry" />
+          <mxGeometry height="15" width="60" x="2930" y="-732.5" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Jacobian Matrix" vertex="1">
-          <mxGeometry height="15" width="60" x="2920" y="-747.5" as="geometry" />
+          <mxGeometry height="15" width="60" x="2930" y="-704.5" as="geometry" />
         </mxCell>
         <mxCell id="Kq57mJpLHHQvfUrVZjlq-38" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.3278" as="geometry">
@@ -6921,8 +6921,14 @@
             <mxPoint x="2740" y="-1090" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="GYFPeL3rR3rU6XD8Bpuw-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;fillColor=default;" value="$$\begin{array}{c}\mathbf{F}:\mathbb{R}^{n}\rightarrow\mathbb{R}^{m}\\[16pt]\mathbf{F}(\mathbf{x})=\left[\begin{array}{c}f_1(x_1,\ldots,x_n)\\f_2(x_1,\ldots,x_n)\\\vdots\\f_m(x_1,\ldots,x_n)\end{array}\right]\end{array}$$" vertex="1">
-          <mxGeometry height="90" width="130" x="2960" y="-963.5" as="geometry" />
+        <mxCell id="GYFPeL3rR3rU6XD8Bpuw-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;fillColor=default;align=left;" value="$$\begin{array}{c}\mathbf{F}:\mathbb{R}^{n}\rightarrow\mathbb{R}^{m}\\[16pt]\mathbf{F}(\mathbf{x})=\left[\begin{array}{c}f_1(x_1,\ldots,x_n)\\f_2(x_1,\ldots,x_n)\\\vdots\\f_m(x_1,\ldots,x_n)\end{array}\right]\end{array}$$" vertex="1">
+          <mxGeometry height="90" width="110" x="3030" y="-987.5" as="geometry" />
+        </mxCell>
+        <mxCell id="GYFPeL3rR3rU6XD8Bpuw-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="$$\frac{\partial f}{\partial x_i}=\lim_{h\to 0}\frac{f(x_1,\ldots,x_i+h,\ldots,x_n)-f(x_1,\ldots,x_i,\ldots,x_n)}{h}$$" vertex="1">
+          <mxGeometry height="30" width="220" x="3020" y="-886.5" as="geometry" />
+        </mxCell>
+        <mxCell id="k7DZWjKbUiVnx5IqV4lD-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;" value="$$D_{\mathbf{u}}f(\mathbf{x})=\lim_{h\to 0}\frac{f(\mathbf{x}+h\mathbf{u})-f(\mathbf{x})}{h}$$" vertex="1">
+          <mxGeometry height="30" width="170" x="3020" y="-825.5" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
