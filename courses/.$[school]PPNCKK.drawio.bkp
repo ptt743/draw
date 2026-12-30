@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="h1cX6w9MaIaaVDz-ixwc">
-    <mxGraphModel dx="883" dy="505" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="1018" dy="540" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -306,6 +306,118 @@
         </mxCell>
         <mxCell id="3ZJjfUuCnXAykOecTK9f-76" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#f8cecc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Citation" vertex="1">
           <mxGeometry height="15" width="30" x="1450" y="705" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;verticalAlign=top;" value="*&amp;nbsp;Xe càng nhòe càng khó nhận diện&lt;br&gt;*&amp;nbsp;Xe càng ở xa càng khó nhận diện&lt;br&gt;*&amp;nbsp;Xe xuất hiện trong gương thường bị đếm hai lần&lt;br&gt;*&amp;nbsp;Xe in trên biển quảng cáo thường bị nhận diện là xe thật&lt;br&gt;*&amp;nbsp;Ảnh càng tối càng khó nhận diện" vertex="1">
+          <mxGeometry height="60" width="220" x="520" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#e1d5e7;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="observation" vertex="1">
+          <mxGeometry height="15" width="50" x="520" y="869.9999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;align=left;verticalAlign=top;" value="*&amp;nbsp;&lt;span style=&quot;white-space: normal;&quot;&gt;Độ nhòe tăng làm tăng tỷ lệ bỏ sót.&lt;/span&gt;&lt;br&gt;*&amp;nbsp;&lt;span style=&quot;white-space: normal;&quot;&gt;Diện tích xe trong ảnh càng nhỏ thì tỷ lệ bỏ sót càng cao.&lt;/span&gt;&lt;br&gt;*&amp;nbsp;Hình phản chiếu làm tăng tỷ lệ phát hiện dư.&lt;br&gt;*&amp;nbsp;Hình quảng cáo phương tiện làm tăng tỷ lệ phát hiện dư&lt;br&gt;*&amp;nbsp;Độ sáng giảm làm tăng tỷ lệ bỏ sót" vertex="1">
+          <mxGeometry height="60" width="220" x="800" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#ffe6cc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="hypothesis" vertex="1">
+          <mxGeometry height="15" width="50" x="800" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-5" edge="1" parent="1" source="nJoviMh5-uzvNQyAoJ1t-2" style="endArrow=open;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endFill=0;" target="nJoviMh5-uzvNQyAoJ1t-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="750" y="860" as="sourcePoint" />
+            <mxPoint x="800" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="lựa chọn bộ kiễm thử" vertex="1">
+          <mxGeometry height="15" width="80" x="510" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-7" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="510" y="920" />
+              <mxPoint x="510" y="790" />
+            </Array>
+            <mxPoint x="520" y="920" as="sourcePoint" />
+            <mxPoint x="520" y="790" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-9" edge="1" parent="1" source="nJoviMh5-uzvNQyAoJ1t-6" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0176" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1033.75" />
+              <mxPoint x="500" y="880" />
+            </Array>
+            <mxPoint x="750" y="940" as="sourcePoint" />
+            <mxPoint x="510" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Test ID" vertex="1">
+          <mxGeometry height="15" width="50" x="560" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Ground Truth" vertex="1">
+          <mxGeometry height="15" width="50" x="630" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Prediction" vertex="1">
+          <mxGeometry height="15" width="50" x="690" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Confidence" vertex="1">
+          <mxGeometry height="15" width="50" x="750" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Latency" vertex="1">
+          <mxGeometry height="15" width="50" x="810" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Result" vertex="1">
+          <mxGeometry height="15" width="50" x="870" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="thống kê tổng hợp" vertex="1">
+          <mxGeometry height="15" width="80" x="510" y="1130" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Điều kiện" vertex="1">
+          <mxGeometry height="15" width="50" x="560" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Tổng mẫu" vertex="1">
+          <mxGeometry height="15" width="50" x="630" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Đúng" vertex="1">
+          <mxGeometry height="15" width="50" x="690" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Phát hiện dư" vertex="1">
+          <mxGeometry height="15" width="50" x="750" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Bỏ sót" vertex="1">
+          <mxGeometry height="15" width="50" x="810" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Tỷ lệ lỗi" vertex="1">
+          <mxGeometry height="15" width="50" x="870" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Đánh giá giả thuyết" vertex="1">
+          <mxGeometry height="15" width="80" x="510" y="1210" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-25" edge="1" parent="1" source="nJoviMh5-uzvNQyAoJ1t-17" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="nJoviMh5-uzvNQyAoJ1t-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1133.75" />
+              <mxPoint x="500" y="1041.25" />
+            </Array>
+            <mxPoint x="610" y="1180" as="sourcePoint" />
+            <mxPoint x="660" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-26" edge="1" parent="1" source="nJoviMh5-uzvNQyAoJ1t-24" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=0.65;strokeColor=#999999;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="nJoviMh5-uzvNQyAoJ1t-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="1213.75" />
+              <mxPoint x="500" y="1141.25" />
+            </Array>
+            <mxPoint x="680" y="1180" as="sourcePoint" />
+            <mxPoint x="730" y="1130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Hypothesis" vertex="1">
+          <mxGeometry height="15" width="50" x="560" y="1241" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Kết quả thực nghiệm" vertex="1">
+          <mxGeometry height="15" width="70" x="625" y="1241" as="geometry" />
+        </mxCell>
+        <mxCell id="nJoviMh5-uzvNQyAoJ1t-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#dae8fc;align=center;verticalAlign=middle;rounded=1;fontSize=8;roundedPerimeter=1;fontFamily=Times New Roman;" value="Đánh giá" vertex="1">
+          <mxGeometry height="15" width="50" x="710" y="1241" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
