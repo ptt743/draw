@@ -1,6 +1,6 @@
 <mxfile host="Electron">
   <diagram name="Page-1" id="BwApbjszImi9kftyV8l2">
-    <mxGraphModel dx="2416" dy="707" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+    <mxGraphModel dx="2052" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -240,6 +240,9 @@
             <mxPoint x="-120" y="550" as="sourcePoint" />
             <mxPoint x="-60" y="370" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="Vt_9eZx61cJ6mDXFYM0m-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=0.65;strokeColor=#999999;fontFamily=Times New Roman;fontSize=8;dashed=1;" value="claude --cloud &quot;sửa lỗi đăng nhập&quot;" vertex="1">
+          <mxGeometry height="31" width="190" x="350" y="254" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
